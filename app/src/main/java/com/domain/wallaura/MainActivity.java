@@ -15,6 +15,7 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import android.util.Log;
 
 
 
@@ -64,7 +65,7 @@ public class MainActivity extends AppCompatActivity {
                     );
 
                 } catch (IOException e) {
-                    e.printStackTrace();
+                    Log.e(TAG, "Failed to set wallpaper", e);
                     runOnUiThread(() ->
                             Toast.makeText(MainActivity.this, "Failed to set wallpaper", Toast.LENGTH_SHORT).show()
                     );

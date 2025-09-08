@@ -43,7 +43,7 @@ public class MainActivity extends AppCompatActivity {
 
     private void setWallpaper(int buttonId, int imageId) {
         Button button = findViewById(buttonId);
-        button.setOnClickListener(v -> {
+        button.setOnClickListener(v -> 
             executorService.execute(() -> {
                 try {
                     WallpaperManager wallpaperManager = WallpaperManager.getInstance(getApplicationContext());

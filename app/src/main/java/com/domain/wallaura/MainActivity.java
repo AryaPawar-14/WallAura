@@ -1,12 +1,12 @@
 package com.domain.wallaura;
 
 import android.app.WallpaperManager;
-import android.graphics.BitmapFactory;
+
 import android.os.Bundle;
 import android.widget.Button;
 import android.widget.Toast;
 
-import com.domain.wallaura.R;
+
 import androidx.appcompat.app.AppCompatActivity;
 
 import java.io.ByteArrayInputStream;

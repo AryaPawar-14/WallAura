@@ -1,4 +1,4 @@
-package com.example.WallAura;
+package com.domain.WallAura;
 
 import android.app.WallpaperManager;
 import android.graphics.BitmapFactory;
@@ -6,6 +6,7 @@ import android.os.Bundle;
 import android.widget.Button;
 import android.widget.Toast;
 
+import com.domain.wallaura.R;
 import androidx.appcompat.app.AppCompatActivity;
 
 import java.io.ByteArrayInputStream;
@@ -14,6 +15,9 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+
+
+
 
 public class MainActivity extends AppCompatActivity {
 

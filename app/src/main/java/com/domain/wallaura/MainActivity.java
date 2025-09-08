@@ -21,6 +21,7 @@ import android.util.Log;
 
 
 public class MainActivity extends AppCompatActivity {
+    private static final String TAG = "MainActivity";
 
     private final ExecutorService executorService = Executors.newCachedThreadPool(); // Use cached thread pool for better performance
 

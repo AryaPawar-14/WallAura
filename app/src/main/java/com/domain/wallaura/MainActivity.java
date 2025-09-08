@@ -1,4 +1,4 @@
-package com.domain.WallAura;
+package com.domain.wallaura;
 
 import android.app.WallpaperManager;
 import android.graphics.BitmapFactory;
